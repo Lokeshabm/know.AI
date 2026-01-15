@@ -1,0 +1,7 @@
+{
+  "name": "Copy of KnowBot AI - Knowledge Base Assistant",
+  "description": "A high-performance knowledge management platform that converts any uploaded file into an interactive AI knowledge base. Features include secure login/register, file indexing, and an advanced chat interface powered by Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
